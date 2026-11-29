@@ -1,0 +1,8 @@
+streamlit
+streamlit-option-menu
+sqlalchemy
+pymysql
+pandas
+numpy
+matplotlib
+seaborn
